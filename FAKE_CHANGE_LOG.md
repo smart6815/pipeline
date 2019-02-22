@@ -23,3 +23,4 @@
 2019-02-21 12:29:42 +0000 - cleanup
 2019-02-21 13:31:14 +0000 - improve function
 2019-02-22 13:21:21 +0000 - improve function
+2019-02-22 16:12:40 +0000 - refactor module
