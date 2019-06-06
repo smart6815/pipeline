@@ -129,3 +129,4 @@
 2019-06-01 16:32:14 +0000 - update code
 2019-06-04 11:00:02 +0000 - improve function
 2019-06-04 18:32:24 +0000 - refactor module
+2019-06-06 09:14:43 +0000 - update docs
