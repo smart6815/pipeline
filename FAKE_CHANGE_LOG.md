@@ -142,3 +142,4 @@
 2019-06-21 10:56:50 +0000 - update docs
 2019-06-21 11:51:41 +0000 - update docs
 2019-06-27 17:45:13 +0000 - improve function
+2019-07-05 14:36:41 +0000 - refactor module
