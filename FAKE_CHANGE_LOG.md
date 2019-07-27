@@ -160,3 +160,4 @@
 2019-07-23 11:25:47 +0000 - improve function
 2019-07-27 15:48:55 +0000 - refactor module
 2019-07-27 19:03:20 +0000 - refactor module
+2019-07-27 13:28:07 +0000 - update docs
